@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph_principal"
+    app:startDestination="@id/homeFragment">
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.HomeFragment"
+        android:label="fragment_home"
+        tools:layout="@layout/fragment_home" >
+        <action
+            android:id="@+id/action_homeFragment_to_lojaFragment"
+            app:destination="@id/lojaFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/buscaFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.BuscaFragment"
+        android:label="fragment_busca"
+        tools:layout="@layout/fragment_busca" >
+        <action
+            android:id="@+id/action_buscaFragment_to_lojaFragment"
+            app:destination="@id/lojaFragment" />
+    </fragment>
+    <fragment
+        android:id="@+id/pedidosFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.PedidosFragment"
+        android:label="fragment_pedidos"
+        tools:layout="@layout/fragment_pedidos" />
+    <fragment
+        android:id="@+id/perfilFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.PerfilFragment"
+        android:label="fragment_perfil"
+        tools:layout="@layout/fragment_perfil" />
+    <fragment
+        android:id="@+id/lojaFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.LojaFragment"
+        android:label="fragment_loja"
+        tools:layout="@layout/fragment_loja" >
+        <action
+            android:id="@+id/action_lojaFragment_to_produtoFragment"
+            app:destination="@id/produtoFragment" />
+        <action
+            android:id="@+id/action_lojaFragment_to_finalizarPedidoFragment"
+            app:destination="@id/finalizarPedidoFragment" />
+        <argument
+            android:name="loja"
+            app:argType="com.douglas2990.v2024.aula.aulaifood.domain.model.Loja" />
+    </fragment>
+    <fragment
+        android:id="@+id/produtoFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.ProdutoFragment"
+        android:label="fragment_produto"
+        tools:layout="@layout/fragment_produto" >
+        <argument
+            android:name="produto"
+            app:argType="com.douglas2990.v2024.aula.aulaifood.domain.model.Produto" />
+        <argument
+            android:name="loja"
+            app:argType="com.douglas2990.v2024.aula.aulaifood.domain.model.Loja" />
+    </fragment>
+    <fragment
+        android:id="@+id/finalizarPedidoFragment"
+        android:name="com.douglas2990.v2024.aula.aulaifood.presentation.ui.fragment.FinalizarPedidoFragment"
+        android:label="fragment_finalizar_pedido"
+        tools:layout="@layout/fragment_finalizar_pedido" />
+</navigation>

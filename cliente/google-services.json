@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "1066348845891",
+    "project_id": "aulafirebase-568e3",
+    "storage_bucket": "aulafirebase-568e3.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066348845891:android:5b84cbbcac40628bcaedf6",
+        "android_client_info": {
+          "package_name": "com.douglas2990.aulas.aulafirebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOjIxC_imtzlivTTw6fizKKWAWW4ef9E8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066348845891:android:b6e4072f54ed558acaedf6",
+        "android_client_info": {
+          "package_name": "com.douglas2990.v2024.aula.aulaifood"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOjIxC_imtzlivTTw6fizKKWAWW4ef9E8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1066348845891:android:cb460da3e41f01accaedf6",
+        "android_client_info": {
+          "package_name": "com.douglas2990.v2024.mandaquiadministrador"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDOjIxC_imtzlivTTw6fizKKWAWW4ef9E8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
